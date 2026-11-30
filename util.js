@@ -2,9 +2,9 @@
 
 // Function to add two numbers
 function add(a, b) {
-    console.log("YAY")
-    console.log('YAY')
-    console.log(`YAY`)
+    if (typeof a !== 'number' || typeof b !== 'number') {
+      throw new TypeError('add expects two numbers');
+    }
     return a + b;
   }
   
