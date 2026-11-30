@@ -5,7 +5,7 @@ function add(a, b) {
     console.log("YAY")
     console.log('YAY')
     console.log(`YAY`)
-    return a + b;
+    return Math.round(a + b);
   }
   
   // Function to subtract two numbers
